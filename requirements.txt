@@ -1,0 +1,2 @@
+# The evidence engine needs nothing. This is for scripts/live_smoke_test.py.
+google-genai
